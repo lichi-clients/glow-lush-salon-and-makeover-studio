@@ -1,0 +1,131 @@
+{
+  "photos": {
+    "logo": {
+      "webp": "/media/photos/logo.webp",
+      "avif": "/media/photos/logo.avif",
+      "transparentPng": "/media/photos/logo-transparent.png",
+      "width": 594,
+      "height": 420,
+      "transparentWidth": 473,
+      "transparentHeight": 214,
+      "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoUAA4APt1apkyopSOiMAgBEBuJaQAAW+q+P4aLTu2AAP72hC4qa2v8UQVKmC/V3xqWscaCBwm0TLp7gJ2WP8c5Iot9ngiAVRZD4JAAAAA="
+    },
+    "hair-curls": {
+      "webp": "/media/photos/hair-curls.webp",
+      "avif": "/media/photos/hair-curls.avif",
+      "width": 1086,
+      "height": 1448,
+      "blurDataURL": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAADwBACdASoPABQAPt1apkyopSOiMAgBEBuJbACdMoRwIsBKpoGaL/nyvrlP2aL1duAA/uqS9iNEVGPszdcNK+YmSF4NTWjVSbtiPlPg/yA+xsz53attIasG09geOwpeT4Vzr6QjPhmZipwsi87d9mTI1yG31FcOZuPJXhKgXWmYmeuGqfh8THF6doYNGzNn0wRMT9MFNwCJL7//55MHp0Pz9XZPpfKv3/+TfyBoWAAAAA=="
+    },
+    "bridal-gown-1": {
+      "webp": "/media/photos/bridal-gown-1.webp",
+      "avif": "/media/photos/bridal-gown-1.avif",
+      "width": 766,
+      "height": 1600,
+      "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoKABQAPt1cpkyopSOiMAgBEBuJYwC7ACHb3tTFq58+vHRSUAD+8MPnCzsdz0wfhSUqLCbeJt46a7NSsGcXv5Ve5FlxV7yMMaZi28bSeQzkH4Re5gR0vphdc2QTCZd5GkYoEJeBGtsVkbzXCExPTe5IiaFuAAAA"
+    },
+    "bridal-gown-2": {
+      "webp": "/media/photos/bridal-gown-2.webp",
+      "avif": "/media/photos/bridal-gown-2.avif",
+      "width": 766,
+      "height": 1600,
+      "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBACdASoKABQAPt1apkyopSOiMAgBEBuJZQC7ACK3nFitWo/63Bpv6XtgAP7uq44KI5AdEq/3lXLZZ43y5NRJH5NtIUKQHhP+GR9TqKXTuVhFb0UzF/0s5J8fA6ClLr/xtCT0HHxgCgbQ+2uhgegk3YADpEoxtSKuAAAA"
+    },
+    "haircut-neon-wall": {
+      "webp": "/media/photos/haircut-neon-wall.webp",
+      "avif": "/media/photos/haircut-neon-wall.avif",
+      "width": 766,
+      "height": 1600,
+      "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACwAwCdASoKABQAPt1cpkyopSOiMAgBEBuJYgCdABssxAB1g8l8OAD+szZYAJ+QIADVmJ6IICz/eEpEZSJqs37cee3Cq0m2AoYocUfEiih6qI4/p4rTzgtcA9I7HHu1yQjxUr+TFLSBUNv/kor8Umwu+1m8d0cKgAA="
+    },
+    "saree-half-saree": {
+      "webp": "/media/photos/saree-half-saree.webp",
+      "avif": "/media/photos/saree-half-saree.avif",
+      "width": 766,
+      "height": 1600,
+      "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAwBACdASoKABQAPt1cpkyopSOiMAgBEBuJaACdMoR3ABCNIP/QkIDHDgAAyzjtwEvP8U3KuBVi51gvmhrwMfKxGFTvQuOuFv4kNDM0H1OqG9tTEtokk4icMjltFPIvkGzt+J8fto370NVu40BGrKEX/duy3T9WgAA="
+    },
+    "bridal-saree-1": {
+      "webp": "/media/photos/bridal-saree-1.webp",
+      "avif": "/media/photos/bridal-saree-1.avif",
+      "width": 766,
+      "height": 1600,
+      "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADQAwCdASoKABQAPt1apkyopSOiMAgBEBuJagCdL1AB0BpzFr5weZgA/tNp13hzLEPaNgnl5DQBKffSlUnelhXeFsWKTEK09qZ3hUxrWiV164EUZqd1LloaTKjnOb1s6SsIjJnSgKKGI7Zkcmccpp0rUk2k4cFLAAA="
+    },
+    "bridal-saree-2": {
+      "webp": "/media/photos/bridal-saree-2.webp",
+      "avif": "/media/photos/bridal-saree-2.avif",
+      "width": 764,
+      "height": 1600,
+      "blurDataURL": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoKABQAPt1apkyopSOiMAgBEBuJagCdMoACtbrPA3wmsBkDBz2gANyfAQ/ugUxMOscD/tJD4eEGTon21nTpf6bivR/v7oC/vkODqkteC6ntlTxriieRKfMI1BK1xoGnfpdZB4LEh7apvv571nRcHJk5mXpFfC0nhoYMqiuSC6pEoAAA"
+    }
+  },
+  "videos": {
+    "reel-bridal-feature": {
+      "mp4": "/media/videos/reel-bridal-feature.mp4",
+      "webm": "/media/videos/reel-bridal-feature.webm",
+      "poster": "/media/videos/reel-bridal-feature-poster.webp",
+      "width": 478,
+      "height": 850,
+      "durationSec": 96,
+      "blurDataURL": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBACdASoLABQAPt1apkyopSOiMAgBEBuJZAC7AYuuz6EyZHVwOo+7wAD+hXlfm4V2BWVI2emszpoUKM69Ti0Ncrnposs7b4vFS7vKwlk9DyNg5hV8NbdKn/+6TmYxd3QLPIVZ9lULIQx67dq8X2TZM5n2qpQYer2mXSKBbTA8Xcek676oYYcdesDLBWrN2LNomOC4qiAAAA==",
+      "mp4Bytes": 2656796,
+      "webmBytes": 9149521
+    },
+    "reel-glam-look-1": {
+      "mp4": "/media/videos/reel-glam-look-1.mp4",
+      "webm": "/media/videos/reel-glam-look-1.webm",
+      "poster": "/media/videos/reel-glam-look-1-poster.webp",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 25,
+      "blurDataURL": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwAwCdASoLABQAPt1apkyopSOiMAgBEBuJQBhQBH9x2v5WCGznmWRgAP7HWwLi2mKgVyJFdgowZqROtOiwUwIXZE4i+urFG1TLjX2lRUzCQOs79lwlR9/pNnywbVCpQnvKLwbZdycUVdFgHJWXRN9X0QARdC+dN3h9m/YjXmISX+ZOOgIToXxgb+c0cPt3xwQX38iNX2tFnt7gAAA=",
+      "mp4Bytes": 2668487,
+      "webmBytes": 2221412
+    },
+    "reel-glam-look-2": {
+      "mp4": "/media/videos/reel-glam-look-2.mp4",
+      "webm": "/media/videos/reel-glam-look-2.webm",
+      "poster": "/media/videos/reel-glam-look-2-poster.webp",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 30,
+      "blurDataURL": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAADQAwCdASoLABQAPt1apkyopSOiMAgBEBuJYwAAW8chT7hptllvPgAA/uDTH8lM5emg4J0nMklrPAmcBXZdyyZO+xb+Ui0Q/0Sw4WKTAgL8Xsk23THPKKDJOzdjdat34SV2bLJPIjI+D4o8uxnw7cpV02LgdbjLIVFS6hU/PvD1mAPbRzQL2AybnT5nmS9wRD6NXtNeJKZgfgAA",
+      "mp4Bytes": 2642279,
+      "webmBytes": 2245482
+    },
+    "reel-glam-look-3": {
+      "mp4": "/media/videos/reel-glam-look-3.mp4",
+      "webm": "/media/videos/reel-glam-look-3.webm",
+      "poster": "/media/videos/reel-glam-look-3-poster.webp",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 30,
+      "blurDataURL": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBACdASoLABQAPt1apkyopSOiMAgBEBuJYwC/OacFnpLZmQXF14aQ/9AA/mTV4ypznXw+KFLVq3v6ydcH110DIn5ruPkyN1HPbxaE67aBE36mgUPxaddnw91PTW7DB6ODfpR3xT1tAVNQcvKhmuXUQVoe96ddhiLjitMGyis6dHT/z1JOF5euyFOzjfmy/UTUEytPxJ1uJaAA",
+      "mp4Bytes": 2728017,
+      "webmBytes": 2636121
+    },
+    "reel-glam-look-4": {
+      "mp4": "/media/videos/reel-glam-look-4.mp4",
+      "webm": "/media/videos/reel-glam-look-4.webm",
+      "poster": "/media/videos/reel-glam-look-4-poster.webp",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 30,
+      "blurDataURL": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwAwCdASoLABQAPt1apkyopSOiMAgBEBuJbACdMoACoNnP/k7nBqjAAP7R7/RlVwjNX3WsDuju/SkAuPtvM7/pN+Ih4CbSPsTqCAH5zYL7TEzpIRFxnZw2avyb933Tt8CfnK98ScnAcq5TS+e5i0Rv4Dxck06svX8YVT1O5jZDB1onO5+BK42OfUwSAAAA",
+      "mp4Bytes": 2600641,
+      "webmBytes": 2867210
+    },
+    "reel-studio-highlight": {
+      "mp4": "/media/videos/reel-studio-highlight.mp4",
+      "webm": "/media/videos/reel-studio-highlight.webm",
+      "poster": "/media/videos/reel-studio-highlight-poster.webp",
+      "width": 720,
+      "height": 1280,
+      "durationSec": 19,
+      "blurDataURL": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADQAwCdASoLABQAPt1apkyopSOiMAgBEBuJaACdAYvMssJkEA1P8IAA9mYwZoVnx1hOip4zNN1coXhWTfOacdJiijgB0d1DqTZJiVTslq9996gPDJpM2B+ipd37ewuQtlJMSd/sZW/lHewxdzo9ZjCLODKshLmtis3TMPqKqQY/QNqID7tP4RJXv4M5eJdblctTAAAA",
+      "mp4Bytes": 2382669,
+      "webmBytes": 1825958
+    }
+  }
+}
